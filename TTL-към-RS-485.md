@@ -39,3 +39,6 @@ void loop()
   int value = Serial.parseInt(); // Прочитане на цяло число изпратено като текст
 } 
 ```
+
+Допълнително описание:
+1. [Първо описание](https://naylampmechatronics.com/blog/37_comunicacion-rs485-con-arduino.html)
